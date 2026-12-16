@@ -62,7 +62,7 @@
     {
       "title": "Manual Means Claude Asks",
       "statement": "While you learn, set Claude to ask first",
-      "visual": "Left half: a blue switch drawn in the on position labelled \"file creation\", with a small green check mark. Right half: a small blue drop-down menu drawn open with two choices, \"Auto\" and \"Manual\"; \"Manual\" is circled in green. Beneath \"Auto\", a small red warning triangle labelled \"may not stop to ask\". Beneath \"Manual\", a green raised hand labelled \"pauses and asks you\".",
+      "visual": "Two separate groups with empty space between them and no arrows anywhere. Left group: a blue switch drawn in the on position labelled \"file creation\", with a small green check mark. Right group: a small blue drop-down menu drawn open with two rows, \"Auto\" on the top row and \"Manual\" on the bottom row; \"Manual\" is circled in green. Directly to the right of the \"Auto\" row, a small red warning triangle labelled \"may not stop to ask\". Directly to the right of the \"Manual\" row, a green raised hand labelled \"pauses and asks you\".",
       "talk": [
         "**What if the most important setting in Claude is one most people never look at?** Imagine handing a new assistant your car keys and saying, go run errands. Most days that's fine. But you'd want them to call you before they did anything you couldn't undo. That call is what this board is about.",
         "Two settings, both quick. On the left, file creation. Turn it on, because skills need it, and we build one today. On the right, the permission setting in the message box. New chats can start in a mode called Auto, where Claude keeps working without stopping to ask, and an automatic check reviews most actions. Here's where it gets interesting: that check can miss things. Manual is the mode where Claude pauses and asks you first. **While you learn, set Claude to ask first.**",
@@ -166,7 +166,7 @@
     {
       "title": "Do It Once, Then Ask",
       "statement": "Do the job once, then ask for the skill",
-      "visual": "A circular loop of five blue boxes joined by green arrows, going clockwise from the top: \"1 do the job\", \"2 turn this into a skill\", \"3 read the three parts\", \"4 run it\", \"5 improve it once\". In the middle of the loop, a small stick figure with a headset and a speech bubble labelled \"make it a skill\". Two small green check marks under box 4 labelled \"run 1\" and \"run 2\".",
+      "visual": "A circular loop of five blue boxes joined by green arrows, going clockwise from the top: \"1 do the job\", \"2 turn this into a skill\", \"3 read the three parts\", \"4 run it\", \"5 improve it once\". In the middle of the loop, a small stick figure with a headset and a speech bubble labelled \"just ask\". Two small green check marks under box 4 labelled \"run 1\" and \"run 2\".",
       "talk": [
         "**What if you never had to write a skill at all?** Most people assume building one means sitting down and writing instructions from scratch. That's the slow way, and you're about to skip it.",
         "You've already done the hard part. You asked Claude what in your inbox needs you today, and you checked its answer. Now, in that same chat, you simply say: turn what we just did into a skill. Claude asks a few questions, writes it, and you read it together, finding the name, the description and the steps. You save it, open a fresh chat, and ask the same question without mentioning the skill. If the description is clear, Claude picks it up on its own.",
@@ -174,7 +174,7 @@
       ],
       "cue": "Slide run G, block 7 (chapter: First skill steps). Then go live. Saving: Claude's save button if it offers one, else upload the ZIP: Plugins, Add, Upload plugin (older: Customize, Skills, +, Create skill, Upload a skill). If Claude ignores the skill, type / and pick it. Drafts stay in the chat; sending still asks [8].",
       "image": "img/slide-13.jpg",
-      "alt": "Whiteboard slide 13 of 14: Do It Once, Then Ask. On the board: 1 do the job; 2 turn this into a skill; 3 read the three parts; 4 run it; 5 improve it once; make it a skill; run 1; run 2. Statement: Do the job once, then ask for the skill"
+      "alt": "Whiteboard slide 13 of 14: Do It Once, Then Ask. On the board: 1 do the job; 2 turn this into a skill; 3 read the three parts; 4 run it; 5 improve it once; just ask; run 1; run 2. Statement: Do the job once, then ask for the skill"
     },
     {
       "title": "Your Week, Systematized",
