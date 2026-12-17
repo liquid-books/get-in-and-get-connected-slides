@@ -4,7 +4,7 @@ Your AI Chief of Staff, Part One, Session 1
 
 **Speaker:** Carlos Marquez  
 **Audience:** Busy professionals who are new to Claude and do no programming, setting it up for their own work and life  
-**Duration:** about 20 minutes (14 slides, about 2737 spoken words at 140 words a minute)  
+**Duration:** about 20 minutes (14 slides, about 2782 spoken words at 140 words a minute)  
 **Theme:** Whiteboard
 
 ---
@@ -17,9 +17,9 @@ Your AI Chief of Staff, Part One, Session 1
 
 Today we fix that, and this path is the map. Six stops. You sign in, you start talking instead of typing, you learn the screen, you give Claude a project that knows you, you connect your real apps with rules you control, and you finish with your first skill, a job Claude does the same way every time. Each stop is short and hands-on, and **every stop ends with something you made yourself.**
 
-Here's the thing to hold on to through all of it. We're not collecting features. **Claude earns its place by giving you time back.** If a stop doesn't save you time this week, we move on. So let's start with your week, not with Claude.
+Here's the thing to hold on to through all of it. **Claude earns its place by giving you time back.** If a stop doesn't save you time this week, we move on. So before the first stop, tell me where you are starting from: which AI do you use today, if any, such as ChatGPT, Gemini, Claude, Copilot or another one, and have you built anything with it, like a custom assistant, an app or a website? Whatever your answer, the next step is the same: look at your week.
 
-*Instructor-only cue:* Slide run A, opens block 1 (chapter: Sign in). Point along the path, then at the clock. Next board straight after; then the demos, then the three things. Sign-in and Pro were done before class [1].
+*Instructor-only cue:* Slide run A, opens block 1 (chapter: Sign in). Point along the path, then at the clock. The talk ends on the starting-point question; let the participant answer, then follow up from the run sheet (no names in the talk). Use the answer to set the pace of the tour. Next board straight after; then the demos, then the three things. Sign-in and Pro were done before class [1].
 
 ---
 
@@ -33,7 +33,7 @@ Each step up hands over a bigger piece of the work. When you brief, you give Cla
 
 **Today you climb from the first step to your first piece of the top one.** But to choose what to hand over, you need the notepad on the left: three jobs that ate your time this week that you wish someone else had done. Those three decide what we build at the end. Write them down, because I'm about to show you what the top step looks like.
 
-*Instructor-only cue:* Slide run A, still block 1. Point at each step. Then go live: two minutes of your own daily brief, then two minutes of Claude in Chrome on the public weather page. Then the participant names and writes down three things (chapter: Your three things).
+*Instructor-only cue:* Slide run A, still block 1. Point at each step. Then go live: 90 seconds of your own daily brief, then 90 seconds of Claude in Chrome on the public weather page. Then the participant names and writes down three things (chapter: Your three things).
 
 ---
 
