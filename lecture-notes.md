@@ -4,7 +4,7 @@ Your AI Chief of Staff, Part One, Session 1
 
 **Speaker:** Carlos Marquez  
 **Audience:** Busy professionals who are new to Claude and do no programming, setting it up for their own work and life  
-**Duration:** about 20 minutes (14 slides, about 2782 spoken words at 140 words a minute)  
+**Duration:** about 20 minutes (14 slides, about 2740 spoken words at 140 words a minute)  
 **Theme:** Whiteboard
 
 ---
@@ -17,9 +17,9 @@ Your AI Chief of Staff, Part One, Session 1
 
 Today we fix that, and this path is the map. Six stops. You sign in, you start talking instead of typing, you learn the screen, you give Claude a project that knows you, you connect your real apps with rules you control, and you finish with your first skill, a job Claude does the same way every time. Each stop is short and hands-on, and **every stop ends with something you made yourself.**
 
-Here's the thing to hold on to through all of it. **Claude earns its place by giving you time back.** If a stop doesn't save you time this week, we move on. So before the first stop, tell me where you are starting from: which AI do you use today, if any, such as ChatGPT, Gemini, Claude, Copilot or another one, and have you built anything with it, like a custom assistant, an app or a website? Whatever your answer, the next step is the same: look at your week.
+Here's the thing to hold on to through all of it. **Claude earns its place by giving you time back.** If a stop doesn't save you time this week, we move on, however much AI you have used before. So let's start with your week, not with Claude.
 
-*Instructor-only cue:* Slide run A, opens block 1 (chapter: Sign in). Point along the path, then at the clock. The talk ends on the starting-point question; let the participant answer, then follow up from the run sheet (no names in the talk). Use the answer to set the pace of the tour. Next board straight after; then the demos, then the three things. Sign-in and Pro were done before class [1].
+*Instructor-only cue:* Slide run A, opens block 1 (chapter: Sign in). Before you share this board, ask where the participant is starting from: which AI, what for, any skills, plugins or agents, anything built. Pick the pace from the run sheet's tracks. With a builder, take boards 1 and 2 in one minute and drop the Sunday-night story. Point along the path, then at the clock. Use the answer to set the pace of the tour. Next board straight after; then the demos, then the three things. Sign-in and Pro were done before class [1].
 
 ---
 
