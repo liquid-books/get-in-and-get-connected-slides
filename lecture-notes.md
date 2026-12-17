@@ -1,10 +1,10 @@
 # Get In and Get Connected
 
-Claude Masterclass, Part One, Session 1
+Your AI Chief of Staff, Part One, Session 1
 
 **Speaker:** Carlos Marquez  
 **Audience:** Busy professionals who are new to Claude and do no programming, setting it up for their own work and life  
-**Duration:** about 19 minutes (14 slides, about 2614 spoken words at 140 words a minute)  
+**Duration:** about 20 minutes (14 slides, about 2737 spoken words at 140 words a minute)  
 **Theme:** Whiteboard
 
 ---
@@ -13,9 +13,9 @@ Claude Masterclass, Part One, Session 1
 
 ![Slide 1](img/slide-01.jpg)
 
-**What would you do with one extra hour every day?** Not a theoretical hour. A real one, this week. Think about the jobs that quietly ate your last few days: sorting email, juggling the calendar, the small errands that each took ten minutes and together took the afternoon. Most people meet Claude as a very smart search box. They ask it one question, get a good answer, and stop there.
+**What is the one job you would hand over first?** Picture Sunday night. You open your inbox and find forty-one messages, nine of them waiting on you. You type the same polite reply you typed on Friday. Maybe you tried an AI once, got a vague answer, and closed the window. The tool was not the problem. Nobody told it who you are, what you need, or what it may touch.
 
-Today we're going somewhere else, and this path is the map. Six stops. You sign in, you start talking instead of typing, you learn the screen, you give Claude a project that knows you, you connect your real apps with rules you control, and you finish with your first skill, a job Claude does the same way every time. Each stop is short and hands-on, and **every stop ends with something you made yourself.**
+Today we fix that, and this path is the map. Six stops. You sign in, you start talking instead of typing, you learn the screen, you give Claude a project that knows you, you connect your real apps with rules you control, and you finish with your first skill, a job Claude does the same way every time. Each stop is short and hands-on, and **every stop ends with something you made yourself.**
 
 Here's the thing to hold on to through all of it. We're not collecting features. **Claude earns its place by giving you time back.** If a stop doesn't save you time this week, we move on. So let's start with your week, not with Claude.
 
@@ -71,11 +71,11 @@ One honest warning. Claude is rolling out a new layout in stages, so your screen
 
 **What if the most important setting in Claude is one most people never look at?** Imagine handing a new assistant your car keys and saying, go run errands. Most days that's fine. But you'd want them to call you before they did anything you couldn't undo. That call is what this board is about.
 
-Two settings, both quick. On the left, file creation. Turn it on, because skills need it, and we build one today. On the right, the permission setting in the message box. New chats can start in a mode called Auto, where Claude keeps working without stopping to ask, and an automatic check reviews most actions. Here's where it gets interesting: that check can miss things. Manual is the mode where Claude pauses and asks you first. **While you learn, set Claude to ask first.**
+Two settings, both quick. On the left, file creation. Turn it on, because skills need it, and we build one today. Claude can also make an artifact, a document or table that opens beside the chat. On the right, the permission setting in the message box. New chats can start in a mode called Auto, where Claude keeps working without stopping to ask, and an automatic check reviews most actions. Here's where it gets interesting: that check can miss things. Manual is the mode where Claude pauses and asks you first. **While you learn, set Claude to ask first.**
 
-Not every screen has this setting yet. If yours doesn't, Claude follows each tool's own permission, which we set when we connect your email. Either way, the idea is the same. **You stay the one who approves anything that matters.** Now let's talk about which Claude you're actually talking to.
+Not every screen has this setting yet. If yours doesn't, Claude follows each tool's own permission, which we set when we connect your email. The desktop app has one more switch, computer use, and it asks before it touches each app. **You stay the one who approves anything that matters.** Now let's talk about which Claude you're actually talking to.
 
-*Instructor-only cue:* Slide run C, block 3 (chapter: Two settings to make now). Settings, Capabilities: Code execution and file creation (newer layout: Create and edit files). Point left, then at Manual. Labels vary: Manual may read Manually approve or Ask before acting. If there is no permission setting, skip it [7].
+*Instructor-only cue:* Slide run C, block 3 (chapter: Two settings to make now). Settings, Capabilities: Create and edit files (older screens: Code execution and file creation). Point left, then at Manual. Labels vary: Manual may read Manually approve or Ask before acting. The setting can differ between the web and the app, so check it in the app the participant uses. If there is no permission setting, skip it [7]. Then, desktop app only: Settings, Capabilities, Computer use, Enable computer use (older Settings: System, This computer) [12].
 
 ---
 
@@ -85,11 +85,11 @@ Not every screen has this setting yet. If yours doesn't, Claude follows each too
 
 **Is the strongest model always the right one to use?** It's tempting to think so. Picture driving a truck to pick up a coffee. It'll get you there, but it's slower to park and it burns more fuel than the job needs.
 
-Claude gives you a few models, and the left of the board shows the three you'll use. **Opus is the strongest for thinking work, and it also uses your plan's limits the fastest.** Sonnet is quicker and lighter, good for most everyday jobs. Haiku handles simple, fast ones. On the right is effort, which sets how hard Claude thinks before it answers. More effort means a more careful answer, but a slower one, and it uses more of your plan.
+Claude gives you a few models, and the left of the board shows the three you'll use. **Opus is for hard thinking, and of the models in your plan it uses your limits fastest.** Sonnet is quicker and lighter, good for most everyday jobs. Haiku handles simple, fast ones. On the right is effort, which sets how hard Claude thinks before it answers. More effort means a more careful answer, but a slower one, and it uses more of your plan.
 
-You might be thinking you'll have to fiddle with this all day. You won't. **Stay on Default, and raise effort when it skips steps.** That's the whole rule. In a few minutes you'll write your own defaults card, so the choice is made once and you stop thinking about it. But first, one idea that explains why a long chat starts to feel slow.
+You might be thinking you'll have to fiddle with this all day. You won't. Your effort menu tags one level Recommended, which today is Medium, and Low and Medium stretch your plan further. **Start on Recommended; raise effort when Claude skips steps.** That's the whole rule. In a few minutes you'll write your own defaults card, so the choice is made once and you stop thinking about it. But first, one idea that explains why a long chat starts to feel slow.
 
-*Instructor-only cue:* Slide run C, block 3 (chapter: Models and effort). Open the model menu live after the next board. Note which model and effort the menu marks as Default; levels vary by model [3]. Fable is paid with usage credits on Pro: skip it [10].
+*Instructor-only cue:* Slide run C, block 3 (chapter: Models and effort). Open the model menu live after the next board. Effort levels on screen: Low, Medium (tagged Recommended), High, Extra, Max (tagged 3.5x or more usage); some models show fewer [3]. If the participant's Pro menu tags another level, the rule is the tag, not Medium. Fable is paid with usage credits on Pro: skip it [10].
 
 ---
 
@@ -103,7 +103,7 @@ Claude has a desk too, and it's called the context window. It's Claude's working
 
 The fix is almost too simple. **New task, new chat.** When the job changes, clear the desk and start fresh. **A new task deserves a new chat.** Put that line on your defaults card, and the next time a chat starts to drift, you'll know what to do.
 
-*Instructor-only cue:* Slide run C, block 3 (chapter: Tokens and the context window). Then go live: the full tour on the participant's screen, file creation on, Manual set, model menu open, defaults card filled in [4].
+*Instructor-only cue:* Slide run C, block 3 (chapter: Tokens and the context window). Then go live: the full tour on the participant's screen, file creation on, Manual set, computer use on (desktop app), model menu open, defaults card filled in [4].
 
 ---
 
@@ -141,11 +141,11 @@ Here's where the key idea breaks, in your favor. A real key is all or nothing. *
 
 **Is the most convenient button in Claude also the most dangerous one?** Picture Claude pausing to ask your permission to send an email. You're busy, the pop-up offers to stop asking forever, and you click it just to make it go away.
 
-Every tool in a connector gets one of three settings, and they're on the board. Always allow, for searching and reading. Always ask, for anything that sends, replies, drafts, deletes, moves or changes. Some screens offer Needs approval instead. It only stops to ask when your message box is on Manual, or has no permission setting at all, so choose Always ask whenever you see it. And Blocked, for anything you never want Claude to do. When Claude wants to use an Always ask tool, it stops and shows you exactly what it plans to do, with an Allow once button.
+The three settings you'll use for every tool are on the board. Always allow, for searching and reading. Always ask, for anything that sends, replies, drafts, deletes, moves or changes. The menu also offers Needs approval, and Gmail starts its write tools there. Needs approval skips the question in Auto mode. **Always ask is the only setting that stops to ask in both modes.** Use it for anything that writes. And Blocked, for anything you never want Claude to do. When Claude wants to use an Always ask tool, it stops and shows you exactly what it plans to do, with an Allow once button.
 
 Allow once means that one action, one time. The other button in that pop-up switches the question off for that tool from then on. **Never click Always allow in the pop-up.** If Claude ever asks to send or delete, that's not an interruption. **That pause is the guardrail working.** Let's connect your email and watch it work.
 
-*Instructor-only cue:* Slide run E, block 5 (chapter: The permission choices). Then go live: connect email, set every tool, check Manual, ask the three-groups inbox question, check two items against the real inbox [6] [7]. Personal Microsoft accounts start with send and change tools on: check every one [11].
+*Instructor-only cue:* Slide run E, block 5 (chapter: The permission choices). Then go live: connect email, then Plugins, Gmail, Permissions tab. Read-only tools on Always allow; Write/delete tools on Always ask (Gmail starts them on Needs approval). Check Manual, ask the three-groups inbox question, check two items against the real inbox [6] [7]. Personal Microsoft accounts may not start on Needs approval: check every tool [11].
 
 ---
 
@@ -183,11 +183,11 @@ The recipe idea breaks in one small way: it's still Claude, so the wording of ea
 
 **What if you never had to write a skill at all?** Most people assume building one means sitting down and writing instructions from scratch. That's the slow way, and you're about to skip it.
 
-You've already done the hard part. You asked Claude what in your inbox needs you today, and you checked its answer. Now, in that same chat, you simply say: turn what we just did into a skill. Claude asks a few questions, writes it, and you read it together, finding the name, the description and the steps. You save it, open a fresh chat, and ask the same question without mentioning the skill. If the description is clear, Claude picks it up on its own.
+You've already done the hard part. You asked Claude what in your inbox needs you today, and you checked its answer. Now, in that same chat, you simply say: turn what we just did into a skill. Claude may ask a few questions, writes it, and shows you a Save plugin card. You read it together, finding the name, the description and the steps, and click Save. Then you open a fresh chat and ask the same question without mentioning the skill. If the description is clear, Claude picks it up on its own.
 
-Then comes the step that makes it yours. Improve it once, using whatever it got wrong, and run it again. **Do the job once, then ask for the skill.** That loop on the board is how you build your first skill. **You don't write skills; you ask for them.**
+Then comes the step that makes it yours. Improve it once, using whatever it got wrong, and run it again. **Do the job once, then ask for the skill.** That loop on the board is how you build your first skill, and it's the habit for every one after it: **if you do a job more than once, make it a skill.** One job per skill, a name that says the job, and once a week, read down your Skills list and tidy it.
 
-*Instructor-only cue:* Slide run G, block 7 (chapter: First skill steps). Then go live. Saving: Claude's save button if it offers one, else upload the ZIP: Plugins, Add, Upload plugin (older: Customize, Skills, +, Create skill, Upload a skill). If Claude ignores the skill, type / and pick it. Drafts stay in the chat; sending still asks [8].
+*Instructor-only cue:* Slide run G, block 7 (chapter: First skill steps). Then go live. Claude shows a Save plugin card: Content to read it, then Save. It appears under Plugins, Your plugins (Skills filter). Three parts: click Email triage, Files tab, skills, email-triage, SKILL.md, then the &lt;/&gt; button. If Claude gives a file instead: Plugins, Add, Upload plugin (older: Customize, Skills, +, Create skill, Upload a skill). If Claude ignores the skill, type / and pick it. Drafts stay in the chat; sending still asks [8].
 
 ---
 
@@ -197,7 +197,7 @@ Then comes the step that makes it yours. Improve it once, using whatever it got 
 
 **What happens when your skills start feeding each other?** One skill saves you a few minutes. Two that work together start to change how your mornings feel.
 
-Here's your practice before next time, and it builds in order. First, a to-do skill: you add things by voice, ask what's on your list, and mark things done, all kept in one file in your Claude Files folder. Second, a daily brief that reads today's calendar and today's list, in under 150 words. Notice the arrow: the brief reads the list. Third, one skill for the job from your three things that comes up most often. And run your email triage on two more days, noting one thing it gets wrong.
+Here's your practice before next time, and it builds in order. First, a to-do skill: you add things by voice, ask what's on your list, and mark things done, all kept in one file in your Claude Files folder. Second, a daily brief that reads today's calendar and today's list, in under 150 words. Notice the arrow: the brief reads the list. Third, one skill for the job from your three things that comes up most often. Work from the real file for that job: put a copy in Claude Files, and if it's from work, check your employer's rules and take out client and employee details first. And run your email triage on two more days, noting one thing it gets wrong.
 
 One small setup job too: create a free GitHub account, because next session we give all of this a home, a private second brain, a place online where your skills and notes live. **Three skills this week, one second brain next.** You came in asking Claude questions. **You're leaving with Claude doing part of your week.**
 
@@ -218,6 +218,7 @@ One small setup job too: create a free GitHub account, because next session we g
 9. [Wispr Flow Help Center: Supported devices and system requirements](<https://docs.wisprflow.ai/articles/1036674442-supported-devices-and-system-requirements>)
 10. [Claude Help Center: Claude Fable models on your plan](<https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan>)
 11. [Claude Help Center: Connect to Microsoft 365](<https://support.claude.com/en/articles/15183774-connect-to-microsoft-365>)
+12. [Claude Help Center: Let Claude use your computer in Cowork](<https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork>)
 
 ---
 

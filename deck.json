@@ -1,10 +1,10 @@
 {
   "slug": "get-in-and-get-connected-slides",
   "title": "Get In and Get Connected",
-  "subtitle": "Claude Masterclass, Part One, Session 1",
+  "subtitle": "Your AI Chief of Staff, Part One, Session 1",
   "speaker": "Carlos Marquez",
   "audience": "Busy professionals who are new to Claude and do no programming, setting it up for their own work and life",
-  "duration": "about 19 minutes",
+  "duration": "about 20 minutes",
   "year": 2026,
   "slides": [
     {
@@ -12,8 +12,8 @@
       "statement": "Claude earns its place by giving you time back",
       "visual": "A winding blue path runs left to right across the board through six numbered stops, each a small rounded box: \"1 Sign in\", \"2 Talk\", \"3 Take the tour\", \"4 Add a project\", \"5 Connect\", \"6 First skill\". The sixth box is drawn in green with a small green star beside it. Above the middle of the path, a blue clock with a green arrow curving back around it, labelled \"time back\". In the top right corner, small blue letters: \"Carlos Marquez\".",
       "talk": [
-        "**What would you do with one extra hour every day?** Not a theoretical hour. A real one, this week. Think about the jobs that quietly ate your last few days: sorting email, juggling the calendar, the small errands that each took ten minutes and together took the afternoon. Most people meet Claude as a very smart search box. They ask it one question, get a good answer, and stop there.",
-        "Today we're going somewhere else, and this path is the map. Six stops. You sign in, you start talking instead of typing, you learn the screen, you give Claude a project that knows you, you connect your real apps with rules you control, and you finish with your first skill, a job Claude does the same way every time. Each stop is short and hands-on, and **every stop ends with something you made yourself.**",
+        "**What is the one job you would hand over first?** Picture Sunday night. You open your inbox and find forty-one messages, nine of them waiting on you. You type the same polite reply you typed on Friday. Maybe you tried an AI once, got a vague answer, and closed the window. The tool was not the problem. Nobody told it who you are, what you need, or what it may touch.",
+        "Today we fix that, and this path is the map. Six stops. You sign in, you start talking instead of typing, you learn the screen, you give Claude a project that knows you, you connect your real apps with rules you control, and you finish with your first skill, a job Claude does the same way every time. Each stop is short and hands-on, and **every stop ends with something you made yourself.**",
         "Here's the thing to hold on to through all of it. We're not collecting features. **Claude earns its place by giving you time back.** If a stop doesn't save you time this week, we move on. So let's start with your week, not with Claude."
       ],
       "cue": "Slide run A, opens block 1 (chapter: Sign in). Point along the path, then at the clock. Next board straight after; then the demos, then the three things. Sign-in and Pro were done before class [1].",
@@ -65,25 +65,25 @@
       "visual": "Two separate groups with empty space between them and no arrows anywhere. Left group: a blue switch drawn in the on position labelled \"file creation\", with a small green check mark. Right group: a small blue drop-down menu drawn open with two rows, \"Auto\" on the top row and \"Manual\" on the bottom row; \"Manual\" is circled in green. Directly to the right of the \"Auto\" row, a small red warning triangle labelled \"may not stop to ask\". Directly to the right of the \"Manual\" row, a green raised hand labelled \"pauses and asks you\".",
       "talk": [
         "**What if the most important setting in Claude is one most people never look at?** Imagine handing a new assistant your car keys and saying, go run errands. Most days that's fine. But you'd want them to call you before they did anything you couldn't undo. That call is what this board is about.",
-        "Two settings, both quick. On the left, file creation. Turn it on, because skills need it, and we build one today. On the right, the permission setting in the message box. New chats can start in a mode called Auto, where Claude keeps working without stopping to ask, and an automatic check reviews most actions. Here's where it gets interesting: that check can miss things. Manual is the mode where Claude pauses and asks you first. **While you learn, set Claude to ask first.**",
-        "Not every screen has this setting yet. If yours doesn't, Claude follows each tool's own permission, which we set when we connect your email. Either way, the idea is the same. **You stay the one who approves anything that matters.** Now let's talk about which Claude you're actually talking to."
+        "Two settings, both quick. On the left, file creation. Turn it on, because skills need it, and we build one today. Claude can also make an artifact, a document or table that opens beside the chat. On the right, the permission setting in the message box. New chats can start in a mode called Auto, where Claude keeps working without stopping to ask, and an automatic check reviews most actions. Here's where it gets interesting: that check can miss things. Manual is the mode where Claude pauses and asks you first. **While you learn, set Claude to ask first.**",
+        "Not every screen has this setting yet. If yours doesn't, Claude follows each tool's own permission, which we set when we connect your email. The desktop app has one more switch, computer use, and it asks before it touches each app. **You stay the one who approves anything that matters.** Now let's talk about which Claude you're actually talking to."
       ],
-      "cue": "Slide run C, block 3 (chapter: Two settings to make now). Settings, Capabilities: Code execution and file creation (newer layout: Create and edit files). Point left, then at Manual. Labels vary: Manual may read Manually approve or Ask before acting. If there is no permission setting, skip it [7].",
+      "cue": "Slide run C, block 3 (chapter: Two settings to make now). Settings, Capabilities: Create and edit files (older screens: Code execution and file creation). Point left, then at Manual. Labels vary: Manual may read Manually approve or Ask before acting. The setting can differ between the web and the app, so check it in the app the participant uses. If there is no permission setting, skip it [7]. Then, desktop app only: Settings, Capabilities, Computer use, Enable computer use (older Settings: System, This computer) [12].",
       "image": "img/slide-05.jpg",
       "alt": "Whiteboard slide 5 of 14: Manual Means Claude Asks. On the board: file creation; Auto; Manual; may not stop to ask; pauses and asks you. Statement: While you learn, set Claude to ask first"
     },
     {
       "title": "Pick the Mind for the Job",
-      "statement": "Stay on Default, and raise effort when it skips steps",
-      "visual": "Left side: three stacked blue boxes labelled \"Opus\", \"Sonnet\", \"Haiku\", with short labels beside them: \"hard thinking\", \"everyday jobs\", \"quick and simple\".  Right side: a large blue dial labelled \"effort\", with \"Low\" at the left end and \"Max\" at the right end; a green tag labelled \"Default\" hangs from the needle.",
+      "statement": "Start on Recommended; raise effort when Claude skips steps",
+      "visual": "Left side: three stacked blue boxes labelled \"Opus\", \"Sonnet\", \"Haiku\", with short labels beside them: \"hard thinking\", \"everyday jobs\", \"quick and simple\".  Right side: a large blue dial labelled \"effort\", with \"Low\" at the left end and \"Max\" at the right end; the needle points about a quarter of the way round from Low, at a small mark labelled \"Medium\", and a green tag labelled \"Recommended\" hangs from the needle.",
       "talk": [
         "**Is the strongest model always the right one to use?** It's tempting to think so. Picture driving a truck to pick up a coffee. It'll get you there, but it's slower to park and it burns more fuel than the job needs.",
-        "Claude gives you a few models, and the left of the board shows the three you'll use. **Opus is the strongest for thinking work, and it also uses your plan's limits the fastest.** Sonnet is quicker and lighter, good for most everyday jobs. Haiku handles simple, fast ones. On the right is effort, which sets how hard Claude thinks before it answers. More effort means a more careful answer, but a slower one, and it uses more of your plan.",
-        "You might be thinking you'll have to fiddle with this all day. You won't. **Stay on Default, and raise effort when it skips steps.** That's the whole rule. In a few minutes you'll write your own defaults card, so the choice is made once and you stop thinking about it. But first, one idea that explains why a long chat starts to feel slow."
+        "Claude gives you a few models, and the left of the board shows the three you'll use. **Opus is for hard thinking, and of the models in your plan it uses your limits fastest.** Sonnet is quicker and lighter, good for most everyday jobs. Haiku handles simple, fast ones. On the right is effort, which sets how hard Claude thinks before it answers. More effort means a more careful answer, but a slower one, and it uses more of your plan.",
+        "You might be thinking you'll have to fiddle with this all day. You won't. Your effort menu tags one level Recommended, which today is Medium, and Low and Medium stretch your plan further. **Start on Recommended; raise effort when Claude skips steps.** That's the whole rule. In a few minutes you'll write your own defaults card, so the choice is made once and you stop thinking about it. But first, one idea that explains why a long chat starts to feel slow."
       ],
-      "cue": "Slide run C, block 3 (chapter: Models and effort). Open the model menu live after the next board. Note which model and effort the menu marks as Default; levels vary by model [3]. Fable is paid with usage credits on Pro: skip it [10].",
+      "cue": "Slide run C, block 3 (chapter: Models and effort). Open the model menu live after the next board. Effort levels on screen: Low, Medium (tagged Recommended), High, Extra, Max (tagged 3.5x or more usage); some models show fewer [3]. If the participant's Pro menu tags another level, the rule is the tag, not Medium. Fable is paid with usage credits on Pro: skip it [10].",
       "image": "img/slide-06.jpg",
-      "alt": "Whiteboard slide 6 of 14: Pick the Mind for the Job. On the board: Opus; Sonnet; Haiku; hard thinking; everyday jobs; quick and simple; effort; Low; Max; Default. Statement: Stay on Default, and raise effort when it skips steps"
+      "alt": "Whiteboard slide 6 of 14: Pick the Mind for the Job. On the board: Opus; Sonnet; Haiku; hard thinking; everyday jobs; quick and simple; effort; Low; Max; Medium; Recommended. Statement: Start on Recommended; raise effort when Claude skips steps"
     },
     {
       "title": "Claude's Desk",
@@ -94,7 +94,7 @@
         "Claude has a desk too, and it's called the context window. It's Claude's working memory for one chat. Everything sits on it: your messages, the files you share, what your connectors bring back, and every reply. As the pile grows, answers get slower, they use more of your plan, and they can get fuzzier. Claude reads and writes in small pieces of words called tokens, and your plan's limits are counted in exactly those pieces. Here's where the desk idea breaks: Claude doesn't just push pages off the edge. When the desk gets close to full, it summarizes the earlier messages so the chat can go on, and that uses more of your plan too.",
         "The fix is almost too simple. **New task, new chat.** When the job changes, clear the desk and start fresh. **A new task deserves a new chat.** Put that line on your defaults card, and the next time a chat starts to drift, you'll know what to do."
       ],
-      "cue": "Slide run C, block 3 (chapter: Tokens and the context window). Then go live: the full tour on the participant's screen, file creation on, Manual set, model menu open, defaults card filled in [4].",
+      "cue": "Slide run C, block 3 (chapter: Tokens and the context window). Then go live: the full tour on the participant's screen, file creation on, Manual set, computer use on (desktop app), model menu open, defaults card filled in [4].",
       "image": "img/slide-07.jpg",
       "alt": "Whiteboard slide 7 of 14: Claude's Desk. On the board: your messages; files; connector results; replies; out of room; new chat. Statement: A new task deserves a new chat"
     },
@@ -130,10 +130,10 @@
       "visual": "Three tall boxes side by side. Left box in green labelled \"Always allow\" with a small eye inside and the note \"searching and reading\". Middle box in blue labelled \"Always ask\" with a raised hand inside and the note \"send, delete, change\". Right box in red labelled \"Blocked\" with a no-entry sign inside and the note \"never\". Below the boxes, a small pop-up window drawn in blue with two buttons, \"Allow once\" circled in green and \"Always allow\" crossed out in red.",
       "talk": [
         "**Is the most convenient button in Claude also the most dangerous one?** Picture Claude pausing to ask your permission to send an email. You're busy, the pop-up offers to stop asking forever, and you click it just to make it go away.",
-        "Every tool in a connector gets one of three settings, and they're on the board. Always allow, for searching and reading. Always ask, for anything that sends, replies, drafts, deletes, moves or changes. Some screens offer Needs approval instead. It only stops to ask when your message box is on Manual, or has no permission setting at all, so choose Always ask whenever you see it. And Blocked, for anything you never want Claude to do. When Claude wants to use an Always ask tool, it stops and shows you exactly what it plans to do, with an Allow once button.",
+        "The three settings you'll use for every tool are on the board. Always allow, for searching and reading. Always ask, for anything that sends, replies, drafts, deletes, moves or changes. The menu also offers Needs approval, and Gmail starts its write tools there. Needs approval skips the question in Auto mode. **Always ask is the only setting that stops to ask in both modes.** Use it for anything that writes. And Blocked, for anything you never want Claude to do. When Claude wants to use an Always ask tool, it stops and shows you exactly what it plans to do, with an Allow once button.",
         "Allow once means that one action, one time. The other button in that pop-up switches the question off for that tool from then on. **Never click Always allow in the pop-up.** If Claude ever asks to send or delete, that's not an interruption. **That pause is the guardrail working.** Let's connect your email and watch it work."
       ],
-      "cue": "Slide run E, block 5 (chapter: The permission choices). Then go live: connect email, set every tool, check Manual, ask the three-groups inbox question, check two items against the real inbox [6] [7]. Personal Microsoft accounts start with send and change tools on: check every one [11].",
+      "cue": "Slide run E, block 5 (chapter: The permission choices). Then go live: connect email, then Plugins, Gmail, Permissions tab. Read-only tools on Always allow; Write/delete tools on Always ask (Gmail starts them on Needs approval). Check Manual, ask the three-groups inbox question, check two items against the real inbox [6] [7]. Personal Microsoft accounts may not start on Needs approval: check every tool [11].",
       "image": "img/slide-10.jpg",
       "alt": "Whiteboard slide 10 of 14: Three Choices for Every Tool. On the board: Always allow; searching and reading; Always ask; send, delete, change; Blocked; never; Allow once. Statement: Never click Always allow in the pop-up"
     },
@@ -169,10 +169,10 @@
       "visual": "A circular loop of five blue boxes joined by green arrows, going clockwise from the top: \"1 do the job\", \"2 turn this into a skill\", \"3 read the three parts\", \"4 run it\", \"5 improve it once\". In the middle of the loop, a small stick figure with a headset and a speech bubble labelled \"just ask\". Two small green check marks under box 4 labelled \"run 1\" and \"run 2\".",
       "talk": [
         "**What if you never had to write a skill at all?** Most people assume building one means sitting down and writing instructions from scratch. That's the slow way, and you're about to skip it.",
-        "You've already done the hard part. You asked Claude what in your inbox needs you today, and you checked its answer. Now, in that same chat, you simply say: turn what we just did into a skill. Claude asks a few questions, writes it, and you read it together, finding the name, the description and the steps. You save it, open a fresh chat, and ask the same question without mentioning the skill. If the description is clear, Claude picks it up on its own.",
-        "Then comes the step that makes it yours. Improve it once, using whatever it got wrong, and run it again. **Do the job once, then ask for the skill.** That loop on the board is how you build your first skill. **You don't write skills; you ask for them.**"
+        "You've already done the hard part. You asked Claude what in your inbox needs you today, and you checked its answer. Now, in that same chat, you simply say: turn what we just did into a skill. Claude may ask a few questions, writes it, and shows you a Save plugin card. You read it together, finding the name, the description and the steps, and click Save. Then you open a fresh chat and ask the same question without mentioning the skill. If the description is clear, Claude picks it up on its own.",
+        "Then comes the step that makes it yours. Improve it once, using whatever it got wrong, and run it again. **Do the job once, then ask for the skill.** That loop on the board is how you build your first skill, and it's the habit for every one after it: **if you do a job more than once, make it a skill.** One job per skill, a name that says the job, and once a week, read down your Skills list and tidy it."
       ],
-      "cue": "Slide run G, block 7 (chapter: First skill steps). Then go live. Saving: Claude's save button if it offers one, else upload the ZIP: Plugins, Add, Upload plugin (older: Customize, Skills, +, Create skill, Upload a skill). If Claude ignores the skill, type / and pick it. Drafts stay in the chat; sending still asks [8].",
+      "cue": "Slide run G, block 7 (chapter: First skill steps). Then go live. Claude shows a Save plugin card: Content to read it, then Save. It appears under Plugins, Your plugins (Skills filter). Three parts: click Email triage, Files tab, skills, email-triage, SKILL.md, then the \u003c/\u003e button. If Claude gives a file instead: Plugins, Add, Upload plugin (older: Customize, Skills, +, Create skill, Upload a skill). If Claude ignores the skill, type / and pick it. Drafts stay in the chat; sending still asks [8].",
       "image": "img/slide-13.jpg",
       "alt": "Whiteboard slide 13 of 14: Do It Once, Then Ask. On the board: 1 do the job; 2 turn this into a skill; 3 read the three parts; 4 run it; 5 improve it once; just ask; run 1; run 2. Statement: Do the job once, then ask for the skill"
     },
@@ -182,7 +182,7 @@
       "visual": "Left side: three blue cards stacked like steps, labelled \"to-do\", \"daily brief\", \"your own skill\", with a green arrow from \"to-do\" into \"daily brief\" labelled \"reads it\". A small file icon beside \"to-do\" labelled \"todo.md\". Right side: a blue cloud shape labelled \"second brain\" with a small lock on it, and a dotted arrow from the cards toward it labelled \"next session\". Bottom left, a small green check box labelled \"free GitHub account\".",
       "talk": [
         "**What happens when your skills start feeding each other?** One skill saves you a few minutes. Two that work together start to change how your mornings feel.",
-        "Here's your practice before next time, and it builds in order. First, a to-do skill: you add things by voice, ask what's on your list, and mark things done, all kept in one file in your Claude Files folder. Second, a daily brief that reads today's calendar and today's list, in under 150 words. Notice the arrow: the brief reads the list. Third, one skill for the job from your three things that comes up most often. And run your email triage on two more days, noting one thing it gets wrong.",
+        "Here's your practice before next time, and it builds in order. First, a to-do skill: you add things by voice, ask what's on your list, and mark things done, all kept in one file in your Claude Files folder. Second, a daily brief that reads today's calendar and today's list, in under 150 words. Notice the arrow: the brief reads the list. Third, one skill for the job from your three things that comes up most often. Work from the real file for that job: put a copy in Claude Files, and if it's from work, check your employer's rules and take out client and employee details first. And run your email triage on two more days, noting one thing it gets wrong.",
         "One small setup job too: create a free GitHub account, because next session we give all of this a home, a private second brain, a place online where your skills and notes live. **Three skills this week, one second brain next.** You came in asking Claude questions. **You're leaving with Claude doing part of your week.**"
       ],
       "cue": "Slide run H, block 8 close (chapter: Practice before the next session). Walk the five practice tasks in the chapter. GitHub password stays in a password manager, never in Claude. Confirm the next session's date.",
@@ -245,6 +245,11 @@
       "n": 11,
       "title": "Claude Help Center: Connect to Microsoft 365",
       "url": "https://support.claude.com/en/articles/15183774-connect-to-microsoft-365"
+    },
+    {
+      "n": 12,
+      "title": "Claude Help Center: Let Claude use your computer in Cowork",
+      "url": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork"
     }
   ]
 }

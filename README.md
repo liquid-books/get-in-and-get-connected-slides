@@ -1,6 +1,6 @@
 # Get In and Get Connected
 
-Claude Masterclass, Part One, Session 1
+Your AI Chief of Staff, Part One, Session 1
 
 A whiteboard deck of 14 slides by Carlos Marquez, with the full talk track.
 
