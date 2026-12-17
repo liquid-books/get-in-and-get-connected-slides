@@ -19,7 +19,7 @@ Today we fix that, and this path is the map. Six stops. You sign in, you start t
 
 Here's the thing to hold on to through all of it. **Claude earns its place by giving you time back.** If a stop doesn't save you time this week, we move on, however much AI you have used before. So let's start with your week, not with Claude.
 
-*Instructor-only cue:* Slide run A, opens block 1 (chapter: Sign in). Before you share this board, ask where the participant is starting from: which AI, what for, any skills, plugins or agents, anything built. Pick the pace from the run sheet's tracks. With a builder, take boards 1 and 2 in one minute and drop the Sunday-night story. Point along the path, then at the clock. Use the answer to set the pace of the tour. Next board straight after; then the demos, then the three things. Sign-in and Pro were done before class [1].
+*Instructor-only cue:* Slide run A, opens block 1 (chapter: Sign in). Before you share this board, ask where the participant is starting from: which AI, what for, any skills, plugins or agents, anything built. Pick the pace from the run sheet's tracks. With a builder, take boards 1 and 2 in one minute and drop the Sunday-night story. Point along the path, then at the clock. Next board straight after; then the demos, then the three things. Sign-in and Pro were done before class [1].
 
 ---
 
